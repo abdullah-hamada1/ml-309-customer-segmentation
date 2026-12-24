@@ -14,7 +14,7 @@ This is the team project for the Machine Learning course: one notebook per membe
 2. In your fork, create a branch named `part-N-<name>` — for example `part-6-mohamed-hussein`.
 3. Add your notebook under `notebooks/`: **Add file → Upload files**, then choose **Create a new branch for this commit** and use the branch name from step 2.
 4. Open a pull request against `main` in this repository. Title it `Part N — <topic>`, for example `Part 6 — Evaluation, GUI and MiniBatch K-Means`.
-5. In the pull request description, say which cover-sheet item your part covers and put your student ID.
+5. In the pull request description, say which cover-sheet item your part covers and which part number you are.
 
 ## Rules
 
