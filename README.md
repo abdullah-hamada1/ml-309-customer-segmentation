@@ -6,16 +6,16 @@ We segment the customers of a UK online gift retailer by how they buy. The data 
 
 ## Team
 
-| # | Name | Student ID | Major |
+| # | Name | Major | Part |
 | --- | --- | --- | --- |
-| 1 | Mohamed Hussein Gomaa Hussein (محمد حسين جمعه حسين) | 931260079 | Data Science |
-| 2 | Mohamed Essam Sadek Abdelhamid (محمد عصام صادق عبدالحميد) | 931260080 | Data Science |
-| 3 | Abdullah Hamada Thabet Ahmed (عبدالله حماده ثابت احمد) | 931240206 | Data Science |
-| 4 | Abdelaziz Ahmed Aziz Sanousi (عبدالعزيز احمد عزيز سنوسي) | 931240204 | Data Science |
-| 5 | Basant Saleh Abdelsayed Riyad (بسنت صالح عبدالسيد رياض) | 931240084 | Data Science |
-| 6 | Mariam Mohamed Mahmoud Mohamed (مريم محمد محمود محمد) | 931260051 | Data Science |
+| 1 | Mohamed Hussein Gomaa Hussein (محمد حسين جمعه حسين) | Data Science | Part 6 — Model evaluation, GUI and MiniBatch K-Means |
+| 2 | Mohamed Essam Sadek Abdelhamid (محمد عصام صادق عبدالحميد) | Data Science | To be filled by the member |
+| 3 | Abdullah Hamada Thabet Ahmed (عبدالله حماده ثابت احمد) | Data Science | To be filled by the member |
+| 4 | Abdelaziz Ahmed Aziz Sanousi (عبدالعزيز احمد عزيز سنوسي) | Data Science | To be filled by the member |
+| 5 | Basant Saleh Abdelsayed Riyad (بسنت صالح عبدالسيد رياض) | Data Science | To be filled by the member |
+| 6 | Mariam Mohamed Mahmoud Mohamed (مريم محمد محمود محمد) | Data Science | To be filled by the member |
 
-Names are transliterated from the course cover sheet; the Arabic spelling is the one on the sheet.
+Names are transliterated from the course cover sheet; the Arabic spelling is the one on the sheet. Each member fills in their own part when they open their pull request.
 
 ## How the work is split
 
